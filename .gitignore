@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Output
+*.pdf
+
+# Cloned repo
+mlflow-repo/
+
+# OS
+.DS_Store
